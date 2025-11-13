@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controlers.ViewBooksController"
+      spacing="12" style="-fx-padding:20;">
+
+    <TableView fx:id="bookTable" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="titleCol" text="Title" prefWidth="150"/>
+            <TableColumn fx:id="authorCol" text="Author" prefWidth="150"/>
+            <TableColumn fx:id="priceCol" text="Price" prefWidth="80"/>
+            <TableColumn fx:id="stockCol" text="Stock" prefWidth="80"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Buy Book" onAction="#onBuy"/>
+        <Button text="Back" onAction="#onBack"/>
+    </HBox>
+
+</VBox>

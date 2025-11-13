@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controlers.HomeController"
+      alignment="CENTER" spacing="15" style="-fx-padding:20;">
+    <Label text="Mini Book Store" style="-fx-font-size:20; -fx-font-weight:bold;"/>
+    <Button text="Add Book" minWidth="200" onAction="#onAddBook"/>
+    <Button text="View / Buy Books" minWidth="200" onAction="#onViewBooks"/>
+    <Button text="Exit" minWidth="200" onAction="#onExit"/>
+</VBox>
